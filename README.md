@@ -66,6 +66,19 @@ npm run dev        # http://localhost:3001
 | `npm run lint` | ESLint |
 | `npm run typecheck` | Generate route types and run TypeScript |
 
+## Deployment
+
+The full AWS EC2 guide (covers both apps) is
+**[DEPLOY.md in kuberanow-editor](https://github.com/KaranJaviya11/kuberanow-editor/blob/main/DEPLOY.md)**.
+
+Deployment files in this repo:
+
+| File | Purpose |
+|---|---|
+| `ecosystem.config.cjs` | PM2 process config (port 3001, bound to 127.0.0.1) |
+| `deploy/deploy.sh` | Pull, install, build and restart on the server |
+| `.github/workflows/ci-deploy.yml` | Lint and type-check on every push; deploy to EC2 on push to `main` |
+
 ## Project structure
 
 ```
