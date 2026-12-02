@@ -68,10 +68,8 @@ npm run dev        # http://localhost:3001
 
 ## Deployment
 
-The full AWS EC2 guide (covers both apps) is
-**[DEPLOY.md in kuberanow-editor](https://github.com/KaranJaviya11/kuberanow-editor/blob/main/DEPLOY.md)**.
-
-Deployment files in this repo:
+Runs on the same AWS EC2 instance as the CMS, behind Nginx (HTTPS via Let's Encrypt) and managed by PM2.
+The Nginx config for both sites lives in `kuberanow-editor/deploy/nginx/`.
 
 | File | Purpose |
 |---|---|
